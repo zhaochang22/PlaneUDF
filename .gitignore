@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+runs/
+data/
+*.xyz
+*.obj
+*.npy
+*.npz
+*.pt
+*.pth
+*.log
+*.csv
+.env
